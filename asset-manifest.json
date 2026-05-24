@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/erp-light-web-prototype/static/css/main.53f2f1b4.css",
+    "main.js": "/erp-light-web-prototype/static/js/main.27e02b18.js",
+    "static/js/453.76a5b0f8.chunk.js": "/erp-light-web-prototype/static/js/453.76a5b0f8.chunk.js",
+    "index.html": "/erp-light-web-prototype/index.html",
+    "main.53f2f1b4.css.map": "/erp-light-web-prototype/static/css/main.53f2f1b4.css.map",
+    "main.27e02b18.js.map": "/erp-light-web-prototype/static/js/main.27e02b18.js.map",
+    "453.76a5b0f8.chunk.js.map": "/erp-light-web-prototype/static/js/453.76a5b0f8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.53f2f1b4.css",
+    "static/js/main.27e02b18.js"
+  ]
+}
